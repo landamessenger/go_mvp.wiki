@@ -19,6 +19,8 @@
 
 [- Configuration](https://github.com/landamessenger/go_mvp/wiki/Installation#configuration)
 
+[- Create new screens](https://github.com/landamessenger/go_mvp/wiki/Installation#create-new-screens)
+
 ### [Lifecycle](https://github.com/landamessenger/go_mvp/wiki/Lifecycle)
 
 [- Implementations](https://github.com/landamessenger/go_mvp/wiki/Lifecycle#implementations)
