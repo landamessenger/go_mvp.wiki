@@ -2,8 +2,7 @@ Add the needed dependencies to your Flutter project.
 
 ```yaml
 dependencies:
-  go_mvp: ^14.2.0
-  go_router: ^14.2.0
+  go_mvp: ^1.0.0
   object: ^1.0.4
 ```
 
