@@ -33,3 +33,11 @@ go_mvp:
 - `baseProjectFolder`: Base project directory, commonly `lib`.
 - `outputFolder`: Directory where the new screens will be created.
 - `modelsFile`: Path where the `object` class generation file is located.
+
+## Create new screens
+
+Run this command for creating new screens:
+
+```bash
+dart run go_mvp:create_screen other_screen
+```
