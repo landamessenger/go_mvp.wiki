@@ -18,7 +18,7 @@
 
 [- Navigate](https://github.com/landamessenger/go_mvp/wiki/Navigation#navigate)
 
-### [State](https://github.com/landamessenger/object/go_mvp/State)
+### [State](https://github.com/landamessenger/go_mvp/wiki/State)
 
 [- Usage from the ViewModel](https://github.com/landamessenger/go_mvp/wiki/State#from-the-viewmodel)
 
