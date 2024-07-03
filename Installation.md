@@ -26,7 +26,7 @@ Before you start creating screens with an MVP architecture, you need to set up a
 > pubspec.yaml
 ```yaml
 dependencies:
-  go_mvp: ^1.0.1
+  go_mvp: ^1.1.0
   object: ^1.1.1
 
 go_mvp:
