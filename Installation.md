@@ -90,9 +90,13 @@ void main() {
     router: router,
     object: Model(),
     debug: false,
-    additionalClasses: [
-      // any class for including in the models file
-    ]
+    lowPerformance: false,
+    refreshLatency: 500,
+    slashResolution: '',
+    additionalClasses: [],
+    screenVisible: (String screen) async {
+      // do something with the visible screen information
+    },
   );
   runApp(const MyApp());
 }
