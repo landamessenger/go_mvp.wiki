@@ -89,6 +89,10 @@ void main() {
   AppManager().configure(
     router: router,
     object: Model(),
+    debug: false,
+    additionalClasses: [
+      // any class for including in the models file
+    ]
   );
   runApp(const MyApp());
 }
