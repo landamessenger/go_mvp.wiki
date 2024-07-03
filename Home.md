@@ -1,7 +1,10 @@
+[![Pub Version](https://img.shields.io/pub/v/go_mvp.svg)](https://pub.dev/packages/go_mvp)
+[![Build Status](https://travis-ci.org/landamessenger/go_mvp.svg?branch=master)](https://travis-ci.org/landamessenger/go_mvp)
+[![Coverage Status](https://coveralls.io/repos/github/landamessenger/go_mvp/badge.svg?branch=master)](https://coveralls.io/github/landamessenger/go_mvp?branch=master)
+
 # go_mvp
 
-`go_mvp` is a Flutter package designed to streamline the preparation of each screen in a project using the MVP (Model-View-Presenter) architecture.
-
+A package designed to streamline the preparation of each screen in a project using the MVP (Model-View-Presenter) architecture.
 
 ## Features
 
@@ -17,7 +20,7 @@
 
 [- Requirements](https://github.com/landamessenger/go_mvp/wiki/Installation#requirements)
 
-[- Configuration](https://github.com/landamessenger/go_mvp/wiki/Installation#configuration)
+[- Project Configuration](https://github.com/landamessenger/go_mvp/wiki/Installation#project-configuration)
 
 [- Create new screens](https://github.com/landamessenger/go_mvp/wiki/Installation#create-new-screens)
 
@@ -26,12 +29,6 @@
 [- Implementations](https://github.com/landamessenger/go_mvp/wiki/Lifecycle#implementations)
 
 ### [Navigation](https://github.com/landamessenger/go_mvp/wiki/Navigation)
-
-[- Routes](https://github.com/landamessenger/go_mvp/wiki/Navigation#routes)
-
-[- Configuration](https://github.com/landamessenger/go_mvp/wiki/Navigation#configuration)
-
-[- Navigate](https://github.com/landamessenger/go_mvp/wiki/Navigation#navigate)
 
 ### [State](https://github.com/landamessenger/go_mvp/wiki/State)
 
